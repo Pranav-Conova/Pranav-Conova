@@ -2,67 +2,50 @@
 {
   "name": "Pranav",
   "role": "Software Engineer",
-  "about": "Most of my work is on the backend with Python and Go, and I build frontends in React and TypeScript. Lately I've been playing with workflow automation and AI-backed apps, and I practise DSA on NeetCode most days. Always happy to talk about interesting projects.",
-  "stack": {
-    "backend": [
-      "Python",
-      "FastAPI",
-      "Django",
-      "Go"
-    ],
-    "frontend": [
-      "React",
-      "TypeScript"
-    ]
-  },
+  "about": "Backend in Python/Go, frontend in React/TS. Into workflow automation and AI-backed apps.",
   "featured_projects": [
     {
       "name": "ppt-remote",
-      "description": "Run your slides with hand gestures via webcam, or turn your phone into a gyroscope laser pointer. Direct WebRTC link for low latency.",
+      "description": "Gesture/gyro slide control over a P2P WebRTC data channel; MediaPipe hand tracking.",
       "tech": [
         "Go",
         "React",
-        "TypeScript",
         "WebRTC",
         "MediaPipe"
       ],
-      "repo": "https://github.com/Pranav-Conova/ppt-remote",
-      "demo": "https://ppt-remote.onrender.com/"
+      "repo": "https://github.com/Pranav-Conova/ppt-remote"
     },
     {
       "name": "Video Reverse Engineer",
-      "description": "Reverse-engineer any viral video edit into an Edit AST (cuts, beats, zooms, transitions, captions), then re-render it with your own footage and music.",
+      "description": "CV pipeline that parses video edits into an Edit AST and re-renders with new media.",
       "tech": [
         "Python",
-        "OpenCV",
-        "Computer vision"
+        "OpenCV"
       ],
       "repo": "https://github.com/Pranav-Conova/video-reverse-engineer"
     },
     {
       "name": "Solo Levelling",
-      "description": "A habit tracker styled after the System from Solo Leveling: Daily Quests, penalties, EXP, levels and ranks, plus a job-application tracker.",
+      "description": "Gamified habit tracker with an EXP/rank engine and REST API.",
       "tech": [
         "FastAPI",
-        "SQLAlchemy",
-        "JavaScript"
+        "SQLAlchemy"
       ],
       "repo": "https://github.com/Pranav-Conova/solo-levelling"
     },
     {
       "name": "OLD.REPORT Backend",
-      "description": "E-commerce API for a clothing store: products, cart, coupons, Razorpay checkout and orders, with Clerk auth and S3 images. Runs as a server or on AWS Lambda.",
+      "description": "E-commerce REST API with Razorpay, Clerk auth and S3; deploys as server or Lambda.",
       "tech": [
         "Go",
         "PostgreSQL",
-        "Razorpay",
         "AWS"
       ],
       "repo": "https://github.com/Pranav-Conova/oldreport-backend-GO-"
     },
     {
       "name": "Claude PR Reviewer for Gitea",
-      "description": "Automated PR reviews for self-hosted Gitea. Reads diffs with full file context and posts inline comments and a summary. No webhooks or inbound ports.",
+      "description": "Polling-based LLM code review bot posting inline diff comments; no webhooks.",
       "tech": [
         "Python",
         "Claude Code",
@@ -72,7 +55,7 @@
     },
     {
       "name": "PDF Parser Service",
-      "description": "A tiny microservice that extracts text from PDFs with PyMuPDF. Multipart or raw upload, optional API key, fits Render's free tier.",
+      "description": "Stateless PDF text-extraction microservice with optional API-key auth.",
       "tech": [
         "FastAPI",
         "PyMuPDF"
