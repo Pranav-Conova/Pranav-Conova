@@ -17,7 +17,6 @@ I build websites, web apps and AI agents. I run [PlotMyWay](https://plotmyway.co
 - [video-reverse-engineer](https://github.com/Pranav-Conova/video-reverse-engineer): turn a video edit into code and re-render it with your own clips
 - [asof-time-aware-rag-gst](https://github.com/Pranav-Conova/asof-time-aware-rag-gst): time-aware RAG for Indian GST law
 - [ppt-remote](https://github.com/Pranav-Conova/ppt-remote): control slides with hand gestures or your phone
-- [code-review-workflow-for-local-gitea](https://github.com/Pranav-Conova/code-review-workflow-for-local-gitea): automated pull request reviews for self-hosted Gitea
 
 ## Contact
 
